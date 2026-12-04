@@ -1,0 +1,8 @@
+name: 01-building-block
+on: push
+jobs:
+  echo-hello:
+    runs-on: ubuntu-22.04
+    steps:
+     - name: Say hello 
+       run: echo "hello"
