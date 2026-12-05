@@ -7,21 +7,21 @@ jobs:
       - name: Show OS
         run: |
           echo "This job is running on a Windows runner."
-          echo "OS runner: ${{runner}}"
+          echo "OS runner: ${{runner.os}}"
   windows-echo:
     runs-on: windows-latest
     steps:
       - name: Show OS
         run: |
           echo "This job is running on a Windows runner."
-          echo "OS runner:  ${{runner}}"
+          echo "OS runner:  ${{runner.os}}"
   mac-echo:
     runs-on: macos-latest
     steps:
       - name: Show OS
         run: |
           echo "This job is running on a MacOS runner"
-          echo "OS runner: ${{runner}}"
+          echo "OS runner: ${{runner.os}}"
         
  
 
