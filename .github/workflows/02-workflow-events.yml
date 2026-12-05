@@ -6,6 +6,6 @@ jobs:
     steps:
       - name: Show the trigger
         run: |
-        echo "Event name: ${{github.event name}}"
+          echo "Event name: ${{ github.event_name }}"
   
   
