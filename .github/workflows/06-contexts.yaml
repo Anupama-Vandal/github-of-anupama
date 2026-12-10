@@ -30,6 +30,12 @@ jobs:
           echo "${{env.MY_WORKFLOW_VAR}}"
           echo "${{env.MY_OVERWRITTEN_VAR}}"
           echo "${{env.MY_JOB_VAR}}"
+  my-data:
+    runs-on: ubuntu-latest
+    steps:
+     - name: Display mine
+       run: |
+         echo "${{env.MY_OVERWRITTEN_VAR}}"
 run-name: 06 - Contexts | DEBUG - ${{ inputs.debug }}
         
   
