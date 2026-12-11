@@ -1,2 +1,3 @@
 # github-of-anupama
-a simple repository for demo purposer and this is edited.
+a simple repository for demo purposer
+Hi
