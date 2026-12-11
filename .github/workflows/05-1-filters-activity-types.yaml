@@ -10,7 +10,7 @@ jobs:
     steps:
       - name: whenever
         run:
-         echo "Running whenever a PR is opened or synchronized AND base branch is main"
+          echo "Running whenever a PR is opened or synchronized AND base branch is main"
   
  
   
