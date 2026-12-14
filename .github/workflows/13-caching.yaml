@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: /workspaces/github-of-anupama/13-caching/react-app
+        working-directory: /workspaces/github-of-anupama/13-caching/template
     steps:
       - name: Checkout code
         uses: actions/checkout@v6
