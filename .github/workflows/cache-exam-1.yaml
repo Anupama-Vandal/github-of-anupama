@@ -14,7 +14,7 @@ jobs:
        uses: actions/cache@v6
        with:
          path: ~/.npm
-         key: key: ${{ runner.os }}-npm-${{ hashFiles('package-lock.json') }}
+         key: ${{ runner.os }}-npm-${{ hashFiles('package-lock.json') }}
        
     
   
